@@ -102,3 +102,7 @@ Frontend Development Student at Noroff
 
 - [GitHub](https://github.com/Krigro)
 - [LinkedIn](https://www.linkedin.com/in/kristine-gr%C3%B8tte-210834456/)
+
+## AI Usage
+
+For documentation of AI usage throughout this assignment, see the [AI Usage Log](./AI_LOG.md).
